@@ -19,7 +19,7 @@ It provides the almost same functionality as Xray plugin for Jira:
 
 > [!IMPORTANT]
 > Starting from version 2.0.0 only latest version of Polarion is supported.
-> Right now it is Polarion 2606.
+> Right now it is Polarion 2612.
 
 ## Documentation
 
@@ -33,7 +33,7 @@ It provides the almost same functionality as Xray plugin for Jira:
 ## Compatibility
 
 This extension is compatible with:
-* Polarion 2606
+* Polarion 2612
 * Java 21
 
 ## Quick start
