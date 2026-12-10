@@ -1,3 +1,2 @@
 Bundle-Activator: ch.sbb.polarion.extension.cucumber.ExtensionBundleActivator
 Bundle-Name: Cucumber Integration Extension for Polarion ALM
-Export-Package: ch.sbb.polarion.extension.cucumber
