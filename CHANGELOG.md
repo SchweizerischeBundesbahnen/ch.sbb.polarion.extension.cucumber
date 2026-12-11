@@ -1,5 +1,14 @@
 # Changelog
 
+## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v6.0.0...v6.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#337](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/337)) ([772bb2b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/772bb2bccbd43eccf5ff2e03599dfe8f730194ee))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#336](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/336)) ([a0274f9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/a0274f992de42a1dc1f6dff8a30913e707209bd8))
+* update generic to 17.0.4 ([#333](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/333)) ([ff83414](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/ff83414ea5d6f09c2e9aa44dc6d80899f71dc210))
+
 ## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v5.3.0...v6.0.0) (2026-12-07)
 
 
