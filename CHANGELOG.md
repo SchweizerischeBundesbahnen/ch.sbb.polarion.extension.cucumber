@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v6.0.1...v6.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#341](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/341)) ([affda63](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/affda639ac264318533c2440ce2ffa517ba8d651))
+* **deps:** update dependency vite to v8.4.2 ([#339](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/339)) ([3c50c89](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/3c50c8934a8b62a1208c62f57d061eec682e7fbd))
+
 ## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v6.0.0...v6.0.1) (2026-12-11)
 
 
