@@ -1,5 +1,26 @@
 # Changelog
 
+## [6.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v6.0.1...v6.0.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.2 ([#342](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/342)) ([61a9d8e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/61a9d8efd39a4801c39aa1635bc1e01d77f1f1cb))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v7 ([#344](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/344)) ([6ae1ac2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/6ae1ac226aa7dc883113e1166d2785bd6cb820ff))
+* **deps:** update dependency @types/node to v26.6.12 ([#343](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/343)) ([da3d97a](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/da3d97ad9c129933b7f3d5522d8ec54ecf8fc588))
+* **deps:** update dependency @types/react to v19.3.4 ([#346](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/346)) ([9e6da01](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/9e6da0191ed546904410af88b52a5ae3e98c2c92))
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([#358](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/358)) ([0abe484](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/0abe4849e13118aa08591acd4c620e881dca44c0))
+* **deps:** update dependency eslint to v10.17.0 ([#350](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/350)) ([189adc8](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/189adc868fd040797fd075ce36d1fd513c6cd821))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#341](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/341)) ([affda63](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/affda639ac264318533c2440ce2ffa517ba8d651))
+* **deps:** update dependency globals to v17.15.1 ([#355](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/355)) ([28bf336](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/28bf3365f805a2aae379e1a112feddbb059a8c15))
+* **deps:** update dependency io.cucumber:gherkin to v43.1.1 ([#347](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/347)) ([4703990](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/470399058164c1996c678c160eea6bd45431ddd2))
+* **deps:** update dependency prettier to v3.10.3 ([#345](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/345)) ([d19af16](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/d19af16afad40679f5b3ea975fea574b873a78f9))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([#351](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/351)) ([ce2a295](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/ce2a295f2addd5a8a9858d90ab70377895607982))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([#356](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/356)) ([67f638c](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/67f638cf448cf82b547a1625266604f35a7d2404))
+* **deps:** update dependency vite to v8.4.2 ([#339](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/339)) ([3c50c89](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/3c50c8934a8b62a1208c62f57d061eec682e7fbd))
+* **deps:** update dependency vite to v8.4.4 ([#349](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/349)) ([6870200](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/68702003244f32f8e4f94dc16d252bbde18c5e93))
+* **deps:** update dependency vite to v8.4.5 ([#354](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/issues/354)) ([6313cf2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/commit/6313cf230bcb8662fa1d4bad7a62f9e51a5a7fe8))
+
 ## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.cucumber/compare/v6.0.0...v6.0.1) (2026-12-11)
 
 
